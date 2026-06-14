@@ -1,0 +1,5 @@
+dist-v2/
+.env
+node_modules/
+.lua/
+.claude/

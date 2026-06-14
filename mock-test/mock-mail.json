@@ -1,0 +1,108 @@
+{
+  "owner": "devashish@gostylist.in",
+  "projects": [
+    { "id": "will",        "members": ["will@willcorp.com"],                                          "keywords": ["will", "acme rollout", "widget"] },
+    { "id": "highfield",   "members": ["conor@highfield.io", "sue@highfield.io", "aisling@highfield.io"], "keywords": ["highfield", "sync", "q3 plan"] },
+    { "id": "noblestride", "members": ["raj@noblestride.com"],                                         "keywords": ["noblestride", "kickoff", "onboarding"] }
+  ],
+  "threads": [
+    {
+      "threadId": "t1",
+      "subject": "Highfield weekly sync — agenda",
+      "messages": [
+        { "messageId": "t1m1", "from": "conor@highfield.io", "to": ["sue@highfield.io", "aisling@highfield.io", "devashish@gostylist.in"], "cc": [], "labels": ["INBOX"], "headers": {}, "body": "Agenda for this week's Highfield sync: timelines and the Q3 plan.", "receivedAt": "2026-06-10T09:00:00Z" }
+      ],
+      "expected": { "class": "project", "projectId": "highfield" }
+    },
+    {
+      "threadId": "t2",
+      "subject": "Acme rollout for Will",
+      "messages": [
+        { "messageId": "t2m1", "from": "will@willcorp.com", "to": ["devashish@gostylist.in"], "cc": [], "labels": ["INBOX"], "headers": {}, "body": "Quick update on the acme rollout — the widget ships Friday.", "receivedAt": "2026-06-09T14:00:00Z" },
+        { "messageId": "t2m2", "from": "devashish@gostylist.in", "to": ["will@willcorp.com"], "cc": [], "labels": ["SENT"], "headers": {}, "body": "Great, thanks for the update.", "receivedAt": "2026-06-09T15:00:00Z" }
+      ],
+      "expected": { "class": "project", "projectId": "will" }
+    },
+    {
+      "threadId": "t3",
+      "subject": "Noblestride kickoff",
+      "messages": [
+        { "messageId": "t3m1", "from": "raj@noblestride.com", "to": ["devashish@gostylist.in"], "cc": [], "labels": ["INBOX"], "headers": {}, "body": "Excited for the Noblestride kickoff next Tuesday.", "receivedAt": "2026-06-11T11:00:00Z" }
+      ],
+      "expected": { "class": "project", "projectId": "noblestride" }
+    },
+    {
+      "threadId": "t4",
+      "subject": "The Weekly Roundup — 12 stories you missed",
+      "messages": [
+        { "messageId": "t4m1", "from": "news@substack.com", "to": ["devashish@gostylist.in"], "cc": [], "labels": ["INBOX", "CATEGORY_PROMOTIONS"], "headers": { "List-Unsubscribe": "<https://substack.com/unsub>" }, "body": "This week's top stories and trends.", "receivedAt": "2026-06-12T06:00:00Z" }
+      ],
+      "expected": { "class": "noise" }
+    },
+    {
+      "threadId": "t5",
+      "subject": "Your verification code",
+      "messages": [
+        { "messageId": "t5m1", "from": "no-reply@bank.com", "to": ["devashish@gostylist.in"], "cc": [], "labels": ["INBOX", "CATEGORY_UPDATES"], "headers": {}, "body": "Your verification code is 884213. Do not share it.", "receivedAt": "2026-06-12T08:30:00Z" }
+      ],
+      "expected": { "class": "noise" }
+    },
+    {
+      "threadId": "t6",
+      "subject": "50% off everything this weekend!",
+      "messages": [
+        { "messageId": "t6m1", "from": "deals@shopify-store.com", "to": ["devashish@gostylist.in"], "cc": [], "labels": ["INBOX", "CATEGORY_PROMOTIONS"], "headers": { "List-Unsubscribe": "<https://store.com/unsub>" }, "body": "Huge sale this weekend — shop now!", "receivedAt": "2026-06-08T07:00:00Z" },
+        { "messageId": "t6m2", "from": "devashish@gostylist.in", "to": ["deals@shopify-store.com"], "cc": [], "labels": ["SENT"], "headers": {}, "body": "Do you ship to India? Asking before I buy.", "receivedAt": "2026-06-08T09:00:00Z" }
+      ],
+      "expected": { "class": "unrouted" }
+    },
+    {
+      "threadId": "t7",
+      "subject": "New arrivals just for you",
+      "messages": [
+        { "messageId": "t7m1", "from": "promo@store.com", "to": ["devashish@gostylist.in"], "cc": [], "labels": ["INBOX", "CATEGORY_PROMOTIONS"], "headers": { "List-Unsubscribe": "<https://store.com/unsub>" }, "body": "Fresh styles dropped today. Treat yourself.", "receivedAt": "2026-06-07T07:00:00Z" }
+      ],
+      "expected": { "class": "noise" }
+    },
+    {
+      "threadId": "t8",
+      "subject": "touching base",
+      "messages": [
+        { "messageId": "t8m1", "from": "aisling@highfield.io", "to": ["stranger@unknown.com", "devashish@gostylist.in"], "cc": [], "labels": ["INBOX"], "headers": {}, "body": "Hey, just touching base about next steps and timelines.", "receivedAt": "2026-06-10T16:00:00Z" }
+      ],
+      "expected": { "class": "unsure" }
+    },
+    {
+      "threadId": "t9",
+      "subject": "Joint Highfield x Will workshop",
+      "messages": [
+        { "messageId": "t9m1", "from": "conor@highfield.io", "to": ["will@willcorp.com", "devashish@gostylist.in"], "cc": [], "labels": ["INBOX"], "headers": {}, "body": "Proposing a joint Highfield x Will workshop to align on planning.", "receivedAt": "2026-06-11T13:00:00Z" }
+      ],
+      "expected": { "class": "multi", "projects": ["highfield", "will"] }
+    },
+    {
+      "threadId": "t10",
+      "subject": "You have 3 new connection requests",
+      "messages": [
+        { "messageId": "t10m1", "from": "notifications@linkedin.com", "to": ["devashish@gostylist.in"], "cc": [], "labels": ["INBOX", "CATEGORY_SOCIAL"], "headers": { "List-Unsubscribe": "<https://linkedin.com/unsub>" }, "body": "See who wants to connect with you.", "receivedAt": "2026-06-12T10:00:00Z" }
+      ],
+      "expected": { "class": "noise" }
+    },
+    {
+      "threadId": "t11",
+      "subject": "Exploring a partnership",
+      "messages": [
+        { "messageId": "t11m1", "from": "jane@neptune.co", "to": ["devashish@gostylist.in"], "cc": [], "labels": ["INBOX"], "headers": {}, "body": "Hi Devashish — we're exploring a potential partnership and would love to chat.", "receivedAt": "2026-06-06T12:00:00Z" }
+      ],
+      "expected": { "class": "unrouted" }
+    },
+    {
+      "threadId": "t12",
+      "subject": "Noblestride onboarding docs",
+      "messages": [
+        { "messageId": "t12m1", "from": "raj@noblestride.com", "to": ["devashish@gostylist.in"], "cc": [], "labels": ["INBOX"], "headers": {}, "body": "The Noblestride onboarding docs are ready for your review.", "receivedAt": "2026-06-12T15:00:00Z" }
+      ],
+      "expected": { "class": "project", "projectId": "noblestride" }
+    }
+  ]
+}

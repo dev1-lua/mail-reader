@@ -1,0 +1,74 @@
+{
+  "owner": "dev@luaimplementation.ai",
+  "projects": [
+    { "id": "will", "name": "Will", "members": [], "keywords": ["will"] },
+    { "id": "highfield", "name": "Highfield", "members": ["conor@highfield.ie", "sue@highfield.ie"], "keywords": ["highfield"] },
+    { "id": "noblestride", "name": "Noblestride", "members": [], "keywords": ["noblestride"] }
+  ],
+  "events": [
+    {
+      "id": "hf1", "recurringEventId": "hf-series", "summary": "Highfield weekly sync",
+      "description": "Status check on the Highfield rollout",
+      "organizer": { "email": "conor@highfield.ie" },
+      "attendees": [{ "email": "dev@luaimplementation.ai", "self": true, "responseStatus": "accepted" }, { "email": "conor@highfield.ie", "responseStatus": "accepted" }],
+      "start": { "dateTime": "2026-06-01T10:00:00Z" }, "end": { "dateTime": "2026-06-01T10:30:00Z" }, "status": "confirmed"
+    },
+    {
+      "id": "hf2", "recurringEventId": "hf-series", "summary": "Highfield weekly sync",
+      "description": "Status check on the Highfield rollout",
+      "organizer": { "email": "conor@highfield.ie" },
+      "attendees": [{ "email": "dev@luaimplementation.ai", "self": true, "responseStatus": "accepted" }, { "email": "conor@highfield.ie", "responseStatus": "accepted" }],
+      "start": { "dateTime": "2026-06-08T10:00:00Z" }, "end": { "dateTime": "2026-06-08T10:30:00Z" }, "status": "confirmed"
+    },
+    {
+      "id": "hf3", "recurringEventId": "hf-series", "summary": "Highfield weekly sync #3",
+      "description": "Status check on the Highfield rollout",
+      "organizer": { "email": "conor@highfield.ie" },
+      "attendees": [{ "email": "dev@luaimplementation.ai", "self": true, "responseStatus": "accepted" }, { "email": "sue@highfield.ie", "responseStatus": "accepted" }],
+      "start": { "dateTime": "2026-06-15T10:00:00Z" }, "end": { "dateTime": "2026-06-15T10:30:00Z" }, "status": "confirmed"
+    },
+    {
+      "id": "nb1", "summary": "Noblestride kickoff",
+      "description": "Initial scoping for the Noblestride deal",
+      "organizer": { "email": "dev@luaimplementation.ai", "self": true },
+      "attendees": [{ "email": "dev@luaimplementation.ai", "self": true, "responseStatus": "accepted" }, { "email": "partner@noblestride.com", "responseStatus": "accepted" }],
+      "start": { "dateTime": "2026-06-12T15:00:00Z" }, "end": { "dateTime": "2026-06-12T16:00:00Z" }, "status": "confirmed"
+    },
+    {
+      "id": "focus1", "summary": "Focus time",
+      "description": "",
+      "organizer": { "email": "dev@luaimplementation.ai", "self": true },
+      "attendees": [{ "email": "dev@luaimplementation.ai", "self": true, "responseStatus": "accepted" }],
+      "start": { "dateTime": "2026-06-10T09:00:00Z" }, "end": { "dateTime": "2026-06-10T11:00:00Z" }, "status": "confirmed"
+    },
+    {
+      "id": "bday1", "summary": "Jane's birthday",
+      "description": "",
+      "organizer": { "email": "dev@luaimplementation.ai", "self": true },
+      "attendees": [],
+      "start": { "date": "2026-06-14" }, "end": { "date": "2026-06-15" }, "status": "confirmed"
+    },
+    {
+      "id": "decl1", "summary": "Vendor pitch (Acme)",
+      "description": "Cold vendor demo",
+      "organizer": { "email": "sales@acme.io" },
+      "attendees": [{ "email": "dev@luaimplementation.ai", "self": true, "responseStatus": "declined" }, { "email": "sales@acme.io", "responseStatus": "accepted" }],
+      "start": { "dateTime": "2026-06-11T13:00:00Z" }, "end": { "dateTime": "2026-06-11T13:30:00Z" }, "status": "confirmed"
+    },
+    {
+      "id": "lunch1", "summary": "Lunch with Sam",
+      "description": "Catch up",
+      "organizer": { "email": "dev@luaimplementation.ai", "self": true },
+      "attendees": [{ "email": "dev@luaimplementation.ai", "self": true, "responseStatus": "accepted" }, { "email": "sam@gmail.com", "responseStatus": "accepted" }],
+      "start": { "dateTime": "2026-06-13T12:00:00Z" }, "end": { "dateTime": "2026-06-13T13:00:00Z" }, "status": "confirmed"
+    }
+  ],
+  "expected": {
+    "hf-series": { "occurrences": 3, "cadence": "weekly", "class": "project", "projectId": "highfield", "title": "Highfield weekly sync" },
+    "nb1": { "occurrences": 1, "cadence": "one-off", "class": "project", "projectId": "noblestride" },
+    "focus1": { "class": "noise" },
+    "bday1": { "class": "noise" },
+    "decl1": { "class": "noise" },
+    "lunch1": { "class": "unrouted-or-unsure" }
+  }
+}

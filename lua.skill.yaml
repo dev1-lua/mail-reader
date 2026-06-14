@@ -1,0 +1,28 @@
+agent:
+  agentId: baseAgent_agent_1781412701404_7sfxx4zku
+  orgId: 24f3997c-2f68-42fc-8426-9e7f5a277e85
+skills:
+  - name: mail-assistant
+    skillId: fd459bdf-dc00-4286-9fa7-a0175bedf128
+    version: 1.0.6
+  - name: calendar-assistant
+    skillId: 75605633-161d-46bb-901f-308fcaa1b5a4
+    version: 1.0.0
+webhooks:
+  - name: gmail-oauth-callback
+    version: 1.0.6
+    webhookId: 4d8ab7db-1a4b-4a2b-94c8-f2d93e3adbb9
+jobs:
+  - jobId: b2322657-ce35-47fa-9363-a9c4a208ddc1
+    name: email-sync
+    version: 1.0.7
+  - jobId: 9911e279-06bf-40fb-ba72-70360c7c6db7
+    name: calendar-sync
+    version: 1.0.0
+preprocessors: []
+postprocessors: []
+mcpServers: []
+backup:
+  activeVersion: 7
+  lastHash: 17118071ba014bc440af212bc15849706be814b3a9de4e0cbfcae1086583bc6b
+  lastPushedAt: '2026-06-14T14:30:06.021Z'
